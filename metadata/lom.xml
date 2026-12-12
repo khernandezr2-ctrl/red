@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lom xmlns="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1">
+  <general>
+    <title><langstring xml:lang="es">Laboratorio de Prompts Docentes</langstring></title>
+    <catalogentry>
+      <catalog>URI</catalog>
+      <entry><langstring xml:lang="x-none">urn:lab:prompts-docentes:001</langstring></entry>
+    </catalogentry>
+    <language>es</language>
+    <description><langstring xml:lang="es">Laboratorio interactivo en el que docentes practican cómo escribir prompts con cinco bloques (rol, contexto, tarea, formato y restricciones) para planear clases, crear rúbricas y acompañar estudiantes, con retos de corrección y decisiones éticas sobre el uso de la IA.</langstring></description>
+    <keyword><langstring xml:lang="es">inteligencia artificial</langstring></keyword>
+    <keyword><langstring xml:lang="es">prompts</langstring></keyword>
+    <keyword><langstring xml:lang="es">formación docente</langstring></keyword>
+    <keyword><langstring xml:lang="es">uso ético de la IA</langstring></keyword>
+    <structure><source><langstring xml:lang="x-none">LOMv1.0</langstring></source><value><langstring xml:lang="x-none">Atomic</langstring></value></structure>
+    <aggregationlevel><source><langstring xml:lang="x-none">LOMv1.0</langstring></source><value><langstring xml:lang="x-none">2</langstring></value></aggregationlevel>
+  </general>
+  <lifecycle>
+    <version><langstring xml:lang="x-none">1.0</langstring></version>
+    <status><source><langstring xml:lang="x-none">LOMv1.0</langstring></source><value><langstring xml:lang="x-none">Final</langstring></value></status>
+    <contribute>
+      <role><source><langstring xml:lang="x-none">LOMv1.0</langstring></source><value><langstring xml:lang="x-none">Author</langstring></value></role>
+      <centity><vcard>BEGIN:VCARD
+FN:Kevin Andrés Hernández Robles
+ORG:Universidad de Cartagena
+END:VCARD</vcard></centity>
+      <date><datetime>2026-12-10</datetime></date>
+    </contribute>
+  </lifecycle>
+  <technical>
+    <format>text/html</format>
+    <format>text/css</format>
+    <format>application/javascript</format>
+    <location type="URI">index.html</location>
+    <requirement>
+      <type><source><langstring xml:lang="x-none">LOMv1.0</langstring></source><value><langstring xml:lang="x-none">Browser</langstring></value></type>
+      <name><source><langstring xml:lang="x-none">LOMv1.0</langstring></source><value><langstring xml:lang="x-none">Any</langstring></value></name>
+    </requirement>
+    <installationremarks><langstring xml:lang="es">Paquete SCORM 1.2. Cargar el archivo .zip en cualquier LMS compatible, por ejemplo Moodle o SCORM Cloud.</langstring></installationremarks>
+    <otherplatformrequirements><langstring xml:lang="es">Navegador web actualizado con JavaScript habilitado.</langstring></otherplatformrequirements>
+    <duration><datetime>PT25M</datetime></duration>
+  </technical>
+  <educational>
+    <interactivitytype><source><langstring xml:lang="x-none">LOMv1.0</langstring></source><value><langstring xml:lang="x-none">Active</langstring></value></interactivitytype>
+    <learningresourcetype><source><langstring xml:lang="x-none">LOMv1.0</langstring></source><value><langstring xml:lang="x-none">Simulation</langstring></value></learningresourcetype>
+    <interactivitylevel><source><langstring xml:lang="x-none">LOMv1.0</langstring></source><value><langstring xml:lang="x-none">High</langstring></value></interactivitylevel>
+    <intendedenduserrole><source><langstring xml:lang="x-none">LOMv1.0</langstring></source><value><langstring xml:lang="x-none">Teacher</langstring></value></intendedenduserrole>
+    <context><source><langstring xml:lang="x-none">LOMv1.0</langstring></source><value><langstring xml:lang="x-none">Higher Education</langstring></value></context>
+    <difficulty><source><langstring xml:lang="x-none">LOMv1.0</langstring></source><value><langstring xml:lang="x-none">Medium</langstring></value></difficulty>
+    <typicallearningtime><datetime>PT25M</datetime></typicallearningtime>
+    <description><langstring xml:lang="es">Dirigido a docentes que quieren integrar la IA como apoyo en planeación, evaluación y acompañamiento.</langstring></description>
+    <language>es</language>
+  </educational>
+  <rights>
+    <cost><source><langstring xml:lang="x-none">LOMv1.0</langstring></source><value><langstring xml:lang="x-none">no</langstring></value></cost>
+    <copyrightandotherrestrictions><source><langstring xml:lang="x-none">LOMv1.0</langstring></source><value><langstring xml:lang="x-none">yes</langstring></value></copyrightandotherrestrictions>
+    <description><langstring xml:lang="es">Licencia Creative Commons Atribución 4.0 Internacional (CC BY 4.0).</langstring></description>
+  </rights>
+  <classification>
+    <purpose><source><langstring xml:lang="x-none">LOMv1.0</langstring></source><value><langstring xml:lang="x-none">Discipline</langstring></value></purpose>
+    <taxonpath>
+      <source><langstring xml:lang="es">Clasificación propia</langstring></source>
+      <taxon><id>TIC-IA</id><entry><langstring xml:lang="es">TIC en educación / Inteligencia artificial</langstring></entry></taxon>
+    </taxonpath>
+  </classification>
+</lom>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laboratorio de Prompts Docentes</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Laboratorio interactivo para aprender a escribir prompts que apoyan la labor docente con inteligencia artificial.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<a class="skip" href="#vista">Saltar al contenido</a>
+<header class="top">
+  <div class="wrap top-in">
+    <p class="kicker">Recursos Educativos Digitales · Actividad 3</p>
+    <h1>Laboratorio de Prompts Docentes</h1>
+    <p class="lede">Practica cómo pedirle ayuda a una IA para planear, evaluar y acompañar, y decide siempre tú.</p>
+  </div>
+</header>
+<div class="barra">
+  <div class="wrap barra-in">
+    <nav aria-label="Módulos del laboratorio"><ol id="nav" class="nav"></ol></nav>
+    <div class="estado">
+      <label for="avance" class="sr">Avance del laboratorio</label>
+      <progress id="avance" max="11" value="0"></progress>
+      <span id="avance-txt" class="mono">0 de 11 actividades</span>
+    </div>
+  </div>
+</div>
+<main id="vista" class="wrap" tabindex="-1"></main>
+<footer class="pie">
+  <div class="wrap">
+    <p><span id="lms-estado" class="mono"></span></p>
+    <p>Autor: Kevin Andrés Hernández Robles · Maestría en Recursos Digitales Aplicados a la Educación, Universidad de Cartagena · Licencia CC BY 4.0 · Las respuestas de la “IA” de este laboratorio son simuladas con fines pedagógicos.</p>
+  </div>
+</footer>
+<div id="anuncio" class="sr" role="status" aria-live="polite"></div>
+<script src="js/scorm.js"></script>
+<script src="js/laboratorio.js"></script>
+</body>
+</html>
